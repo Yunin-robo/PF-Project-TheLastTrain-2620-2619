@@ -265,7 +265,7 @@ while (running){
   cout << "******** MESSAGE ********" << endl;
   if (message != ""){cout << endl << message << endl; message = "";}
   cout << endl;
-  cout << "> ";
+  cout << "$: ";
 
   if (!getline(cin, line)){break;}
   istringstream in(line);
