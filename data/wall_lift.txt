@@ -1,0 +1,7 @@
+4 4
+Move 5 4
+Move 2 4
+Move 4 3
+Move 4 2
+Move 4 4
+Quit

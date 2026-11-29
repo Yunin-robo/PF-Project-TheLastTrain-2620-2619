@@ -1,0 +1,7 @@
+1 2
+Collect <
+Save
+Move 1 1
+Load
+Collect <
+Quit

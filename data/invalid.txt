@@ -1,0 +1,11 @@
+3 1
+Move 3 2
+Move 4 1
+Move 9 9
+Collect X
+Use *
+Unlock 427
+Board
+foo
+Move abc
+Quit

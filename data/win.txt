@@ -1,0 +1,41 @@
+4 2
+Collect $
+Collect %
+Move 4 1
+Use %
+Move 5 1
+Inspect
+Move 5 2
+Move 5 3
+Collect @
+Move 5 4
+Collect &
+Move 4 4
+Move 4 3
+Inspect
+Move 4 4
+Move 2 4
+Move 2 3
+Move 1 2
+Collect <
+Move 1 1
+Move 2 1
+Move 3 1
+Move 3 2
+Inspect
+Move 3 3
+Use @
+Move 3 2
+Move 3 1
+Move 2 1
+Move 1 1
+Move 1 2
+Move 2 3
+Move 2 4
+Move 5 4
+Move 5 3
+Move 5 2
+Move 5 1
+Unlock 427
+Move 5 2
+Board
