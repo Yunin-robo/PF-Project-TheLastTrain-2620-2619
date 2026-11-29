@@ -34,11 +34,15 @@ else { for (int i =0;i < entityCount;i++){
         cout << symbol << " " << getEntityName(symbol) << endl;}}}
         
 void renderAsciiBuilding(int playerFloor, int playerRoom){
+  cout << "+------------+" << endl;
   for (int i=NUM_FLOORS;i>=1; i--){
+    cout << "|";
     for (int j = 1; j<=ROOMS_PER_FLOOR; j++){
       if (i == playerFloor && j== playerRoom){cout << "🧍 ";}
       else {cout << " . ";}}
-    cout << " Floor " << i << endl;}}
+    cout << "| Floor " << i << endl;}
+      cout << "+------------+" << endl;}
+
 
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]){
   const char* objectiveNames[NUM_OBJECTIVES] = {"Master Key collected","Clue 4 discovered", "Clue 2 discovered","Clue 7 discovered", "Cabinet unlocked",
