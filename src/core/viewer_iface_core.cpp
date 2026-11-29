@@ -36,8 +36,8 @@ else { for (int i =0;i < entityCount;i++){
 void renderAsciiBuilding(int playerFloor, int playerRoom){
   for (int i=NUM_FLOORS;i>=1; i--){
     for (int j = 1; j<=ROOMS_PER_FLOOR; j++){
-      if (i == playerFloor && j== playerRoom){cout << " 🙂";}
-      else {cout << "[.]";}}
+      if (i == playerFloor && j== playerRoom){cout << "🧍 ";}
+      else {cout << " . ";}}
     cout << " Floor " << i << endl;}}
 
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]){
