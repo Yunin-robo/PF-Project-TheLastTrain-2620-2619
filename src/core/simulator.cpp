@@ -253,6 +253,11 @@ while (running){
   cout << "|" << setfill(' ') << setw(49) << "|" << endl;
   cout << "+**********<-.-.-.-.-.-.-.-.-.-.-.-.-.>***********+" << endl;
   cout << endl;
+  ifstream mapView("data/map.txt");
+  string mapLine;
+  while (getline(mapView, mapLine)) {cout << mapLine << "\n";}
+  cout << "\n";
+  cout << endl;
   cout << "***** CURRENT POSITION *****" << endl;
   cout << endl;
   renderAsciiBuilding(playerFloor, playerRoom);
@@ -340,15 +345,7 @@ while (running){
 
   //OBJECTIVES
   else if (command == "Objectives"){cout <<endl; renderObjectivesChecklist(objectives);}
-  
-  // Building Map
-  else if (command == "Building"){
-    ifstream mapView("data/building.txt");
-    string mapLine;
-    while (getline(mapView, mapLine)) {cout << mapLine << "\n";}
-    cout << "\n";
-    cout << endl;}
-    
+      
   //CONNECTION
   else if (command == "Connections"){
     cout << "Connections in the map: " << endl;
